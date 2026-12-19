@@ -2,7 +2,7 @@
 
 C++ and Python implementation of a 2D Hopfield associative memory network using Metropolis Monte Carlo dynamics. The project explores pattern retrieval from noisy or random initial states, thermal phase transitions, and network storage capacity.
 
-> **Note:** The full technical report (`Hopfield_María-Ruiz.pdf`) is written in Spanish.
+> **Note:** The full technical report (`Hopfield.pdf`) is written in Spanish.
 
 ## Key Features & Results
 - **Monte Carlo Simulation (C++):** Simulates spin-lattice dynamics with Hebbian learning weights, optimizing local energy-update calculations for large grids.
