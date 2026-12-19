@@ -9,17 +9,14 @@ C++ and Python implementation of a 2D Hopfield associative memory network using 
 - **Pattern Retrieval & Phase Transitions:** Tracks the overlap parameter $m(t)$ against Monte Carlo steps and temperature $T$ for single-pattern and three-pattern memories, starting from both random (`aleatorio/`) and deformed (`con_deformacion/`) initial states.
 - **Storage Capacity:** Evaluates the maximum number of retrievable patterns as a function of network size, reproducing the theoretical storage limit within ~10%.
 - **Visualization (Python):** Automated plotting of overlap curves and animation of the 2D lattice evolution across temperatures.
-
-![Phase transition](un_patron/con_deformacion/GIFS30/im1_T0.0160.gif)
-![Storage capacity](muchos_patrones/nombre_de_tu_grafica.png)
-
+  
 ## Selected Results
 
-![Phase transition](ruta/a/figura4_m_vs_T.png)
-*Overlap $|m|$ vs. temperature $T$ after 150 Monte Carlo steps for a single stored pattern ($128 \times 128$ lattice), showing the order–disorder phase transition around $T_c \approx 0.021$ for both random and 30% deformed initial states.*
+![Phase transition](un_patron/un_patron_m_vs_T.png)
+Overlap $`|m|`$ vs. temperature $`T`$ after 150 Monte Carlo steps for a single stored pattern ($`128 \times 128`$ lattice), showing the order–disorder phase transition around $`T_c \approx 0.021`$ for both random and 30% deformed initial states.
 
-![Storage capacity](ruta/a/figura10_capacidad.png)
-*Number of recalled patterns ($|m^\mu| > 0.75$) vs. stored patterns for a 400-neuron network ($N = 20$, $T = 0.0001$). Memory collapses around $P_c \approx 50$ ($\alpha_c = 0.125$, within ~9.4% of the theoretical thermodynamic limit $\alpha_c \approx 0.138$).*
+![Storage capacity](muchos_patrones/Prec_vs_alm.png)
+Number of recalled patterns ($|m^\mu| > 0.75$) vs. stored patterns for a 400-neuron network ($N = 20$, $T = 0.0001$). Memory collapses around $P_c \approx 50$ ($\alpha_c = 0.125$, within ~9.4% of the theoretical thermodynamic limit $\alpha_c \approx 0.138$).
 
 
 ## Repository Structure
@@ -40,7 +37,7 @@ C++ and Python implementation of a 2D Hopfield associative memory network using 
 
 ### Code Overview
 - **Main Hopfield simulations (`un_patron/`, `tres_patrones/`):** Generate `s_historial_T_[T].txt` (full lattice history for animations) and `m_T_[T].txt` (overlap vs. Monte Carlo steps).
-- **Temperature-sweep variants (`guardar_m_T*.cpp`):** Compute the overlap across many temperatures (`m_vs_T.txt`) without writing the full spin matrix $s$ at each step to speed up execution and avoid large output files
+- **Temperature-sweep variants (`guardar_m_T*.cpp`):** Compute the overlap across many temperatures (`m_vs_T.txt`) without writing the full spin matrix $s$ at each step to speed up execution and avoid large output files.
 - **Plotting scripts (`*.py`):** Generate the overlap vs. Monte Carlo steps and overlap vs. temperature figures included in the report.
 
 
